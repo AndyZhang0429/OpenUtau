@@ -199,7 +199,7 @@ public class CustomTheme {
 
         public string WhiteKeyColorLeft = "Transparent";
         public string WhiteKeyColorRight = "Transparent";
-        public string WhiteKeyNameColor = "#FF347C";
+        public string WhiteKeyNameColor = "#FF347c";
             
         public string CenterKeyColorLeft = "#FFDDE6";
         public string CenterKeyColorRight = "#FFCEDC";
@@ -208,7 +208,6 @@ public class CustomTheme {
         public string BlackKeyColorLeft = "#FF71A3";
         public string BlackKeyColorRight = "#FF347C";
         public string BlackKeyNameColor = "#FFFFFF";
-
     }
 }
 
